@@ -1,0 +1,25 @@
+title,genre,tags,description,platforms,multiplayer,price,popularity
+Elden Ring,"RPG;Action;Open-World","Soulslike;Hardcore;Exploration;Boss Fights","Hard open-world action RPG with exploration and tough bosses.","PC;PlayStation;Xbox",False,Paid,98
+The Witcher 3: Wild Hunt,"RPG;Action;Open-World","Story Rich;Choice Matters;Exploration;Fantasy","Narrative-driven open-world RPG with meaningful choices.","PC;PlayStation;Xbox;Nintendo",False,Paid,96
+Hades,"Rogue-lite;Action","Fast-Paced;Isometric;Greek Mythology","Run-based action rogue-lite with tight combat.","PC;PlayStation;Xbox;Nintendo",False,Paid,90
+Stardew Valley,"Simulation;Indie","Farming;Relaxing;Romance;Pixel Art","Cozy farming and life sim.","PC;PlayStation;Xbox;Nintendo;Mobile",True,Paid,95
+Valorant,"FPS;Tactical","Competitive;Hero Shooter;Esports","5v5 tactical hero shooter.",PC,True,Free,94
+Counter-Strike 2,"FPS;Tactical","Competitive;Esports;Team-Based","Fast, precise tactical shooter.",PC,True,Free,97
+Minecraft,"Sandbox;Survival","Creative;Building;Procedural","Build, craft, explore infinite worlds.","PC;PlayStation;Xbox;Nintendo;Mobile",True,Paid,99
+Apex Legends,"FPS;Battle Royale","Hero Shooter;Fast-Paced;Sliding","Squad-based BR with abilities.","PC;PlayStation;Xbox;Nintendo",True,Free,90
+Fortnite,"Battle Royale;Third-Person","Building;Cross-Platform;Live Events","Massive BR + creative modes.","PC;PlayStation;Xbox;Nintendo;Mobile",True,Free,93
+League of Legends,"MOBA","Esports;Competitive;Top-Down","Strategic 5v5 lane-based MOBA.",PC,True,Free,98
+DOTA 2,"MOBA","Esports;Complex;Team-Based","Deep, complex MOBA.",PC,True,Free,92
+GTA V (Story Mode),"Action;Open-World","Crime;Driving;Sandbox","Satirical open-world action.","PC;PlayStation;Xbox",False,Paid,97
+Genshin Impact,"Action;RPG;Open-World","Anime;Gacha;Co-op","Elemental action RPG with co-op.","PC;PlayStation;Mobile",True,Free,89
+Forza Horizon 5,"Racing;Open-World","Arcade;Car Collection;Seasonal","Open-world racing festival.",PC;Xbox,True,Paid,88
+FIFA 24 (EA FC),"Sports","Football;Online;Career Mode","Football simulation with online play.","PC;PlayStation;Xbox;Nintendo",True,Paid,86
+Overwatch 2,"FPS;Hero Shooter","Team-Based;Abilities;Cartoony","Team hero shooter.",PC;PlayStation;Xbox;Nintendo,True,Free,82
+Celeste,"Platformer;Indie","Challenging;Pixel Art;Story Rich","Precise platformer with heartfelt story.","PC;PlayStation;Xbox;Nintendo",False,Paid,80
+Hollow Knight,"Metroidvania;Action","Challenging;Exploration;Indie","Atmospheric action exploration.","PC;PlayStation;Xbox;Nintendo",False,Paid,91
+Among Us,"Party;Social Deduction","Deception;Casual;Cross-Platform","Social deduction party game.","PC;PlayStation;Xbox;Nintendo;Mobile",True,Paid,85
+Civilization VI,"Strategy;Turn-Based","4X;Historical;Deep Systems","Turn-based empire builder.","PC;Nintendo;Mobile",True,Paid,84
+Factorio,"Automation;Strategy;Indie","Factory;Optimization;Logistics","Automation and logistics builder.","PC;Nintendo",True,Paid,83
+Call of Duty: Warzone,"FPS;Battle Royale","Realistic;Cross-Platform;Competitive","Realistic BR with loadouts.",PC;PlayStation;Xbox,True,Free,87
+Terraria,"Sandbox;Adventure","2D;Crafting;Exploration","2D crafting and exploration sandbox.","PC;PlayStation;Xbox;Nintendo;Mobile",True,Paid,88
+Disco Elysium,"RPG;Narrative","Detective;Choice Matters;Isometric","Narrative RPG with skill checks.","PC;PlayStation;Xbox;Nintendo",False,Paid,78
